@@ -1,0 +1,2 @@
+# Project developed and run in Google Colab
+# No additional Python packages required
